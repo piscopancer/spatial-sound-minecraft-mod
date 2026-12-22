@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="spatial_sound"
+version="0.1.0"
+displayName="Spatial Sound"
+description="Room reflections, occlusion and sound around corners."
+[[mixins]]
+config="spatial_sound.mixins.json"
+[[dependencies.spatial_sound]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.215,21.2)"
+[[dependencies.spatial_sound]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+
+[[dependencies.spatial_sound]]
+modId="yet_another_config_lib_v3"
+type="required"
+versionRange="[3.8.2,4)"
+side="CLIENT"
+

@@ -1,0 +1,18 @@
+{
+  "spatial_sound.wet": "Отражения и реверберация",
+  "spatial_sound.enabled.help": "При наличии Sound Physics Remastered обработка Spatial Sound приостанавливается. Требуется OpenAL EFX.",
+  "spatial_sound.paths": "Препятствия",
+  "spatial_sound.budget": "Источников за такт",
+  "spatial_sound.updates": "Расчёт путей",
+  "spatial_sound.shadow.help": "Затухание звука в преградах зависит от материала и толщины. При 0% преграды не влияют на звук, при 200% потери в децибелах удваиваются.",
+  "spatial_sound.unit": "%s",
+  "spatial_sound.budget.help": "Лимит повторных расчётов. Большие значения ускоряют реакцию при множестве звуков и повышают нагрузку.",
+  "spatial_sound.bend.help": "Сколько звука доходит через свободные проходы рядом с краем стены.",
+  "spatial_sound.enabled": "Пространственный звук",
+  "spatial_sound.performance": "Производительность",
+  "spatial_sound.general": "Общие",
+  "spatial_sound.space": "Акустика",
+  "spatial_sound.wet.help": "Громкость отклика помещения. В открытом поле отражений меньше.",
+  "spatial_sound.shadow": "Звуковая тень",
+  "spatial_sound.bend": "Огибание углов"
+}

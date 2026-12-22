@@ -1,0 +1,27 @@
+.gradle/
+build/
+run/
+.idea/
+bin/
+*.iml
+run-local/
+run-preview/
+
+# Local runs, developer overrides and release materials
+*.log
+*.hprof
+.env
+.env.*
+local.paths.psd1
+/modrinth/
+/package-modrinth.ps1
+/artwork/*
+!/artwork/wrath/
+/artwork/wrath/*
+!/artwork/wrath/12-Wrath-Vault.svg
+/out/
+/.vscode/
+/dev/*.jar
+
+# Private project notes
+/.local-notes/

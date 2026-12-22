@@ -1,0 +1,18 @@
+{
+  "spatial_sound.wet": "Reflections and reverb",
+  "spatial_sound.enabled.help": "Spatial Sound yields to Sound Physics Remastered when installed. Requires OpenAL EFX.",
+  "spatial_sound.paths": "Obstacles",
+  "spatial_sound.budget": "Sources per tick",
+  "spatial_sound.updates": "Path updates",
+  "spatial_sound.shadow.help": "Sound loss through obstacles depends on material and thickness. At 0% obstacles have no effect. At 200% the loss in decibels doubles.",
+  "spatial_sound.unit": "%s",
+  "spatial_sound.budget.help": "Recalculation limit. Higher values respond faster in crowded scenes at higher CPU cost.",
+  "spatial_sound.bend.help": "How much sound arrives through nearby openings around a wall.",
+  "spatial_sound.enabled": "Spatial sound",
+  "spatial_sound.performance": "Performance",
+  "spatial_sound.general": "General",
+  "spatial_sound.space": "Acoustics",
+  "spatial_sound.wet.help": "Room response level. Open areas have fewer reflections.",
+  "spatial_sound.shadow": "Acoustic shadow",
+  "spatial_sound.bend": "Diffraction"
+}
